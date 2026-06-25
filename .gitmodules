@@ -1,0 +1,112 @@
+[submodule "proofs/rust-fil-proofs-ffi"]
+	path = proofs/rust-fil-proofs-ffi
+	url = https://github.com/filecoin-project/rust-fil-proofs-ffi.git
+	branch = master
+[submodule "proofs/rust-filecoin-proofs-api"]
+	path = proofs/rust-filecoin-proofs-api
+	url = https://github.com/filecoin-project/rust-filecoin-proofs-api.git
+	branch = master
+[submodule "proofs/rust-fil-proofs"]
+	path = proofs/rust-fil-proofs
+	url = https://github.com/filecoin-project/rust-fil-proofs.git
+	branch = master
+[submodule "proofs/bellperson"]
+	path = proofs/bellperson
+	url = https://github.com/filecoin-project/bellperson.git
+	branch = master
+[submodule "proofs/merkletree"]
+	path = proofs/merkletree
+	url = https://github.com/filecoin-project/merkletree.git
+	branch = master
+[submodule "proofs/neptune"]
+	path = proofs/neptune
+	url = https://github.com/lurk-lab/neptune.git
+	branch = main
+[submodule "proofs/neptune-triton"]
+	path = proofs/neptune-triton
+	url = https://github.com/lurk-lab/neptune-triton.git
+	branch = master
+[submodule "proofs/paired"]
+	path = proofs/paired
+	url = https://github.com/filecoin-project/paired.git
+	branch = master
+[submodule "integrations/lotus"]
+	path = integrations/lotus
+	url = https://github.com/filecoin-project/lotus.git
+	branch = master
+[submodule "integrations/boost"]
+	path = integrations/boost
+	url = https://github.com/filecoin-project/boost.git
+	branch = main
+[submodule "integrations/builtin-actors"]
+	path = integrations/builtin-actors
+	url = https://github.com/filecoin-project/builtin-actors.git
+	branch = master
+[submodule "integrations/ref-fvm"]
+	path = integrations/ref-fvm
+	url = https://github.com/filecoin-project/ref-fvm.git
+	branch = master
+[submodule "integrations/go-f3"]
+	path = integrations/go-f3
+	url = https://github.com/filecoin-project/go-f3.git
+	branch = main
+[submodule "support/cbor-gen"]
+	path = support/cbor-gen
+	url = https://github.com/whyrusleeping/cbor-gen.git
+	branch = master
+[submodule "support/go-graphsync"]
+	path = support/go-graphsync
+	url = https://github.com/ipfs/go-graphsync.git
+	branch = main
+[submodule "support/go-address"]
+	path = support/go-address
+	url = https://github.com/filecoin-project/go-address.git
+	branch = master
+[submodule "support/go-amt-ipld"]
+	path = support/go-amt-ipld
+	url = https://github.com/filecoin-project/go-amt-ipld.git
+	branch = master
+[submodule "support/go-bitfield"]
+	path = support/go-bitfield
+	url = https://github.com/filecoin-project/go-bitfield.git
+	branch = master
+[submodule "support/go-cbor-util"]
+	path = support/go-cbor-util
+	url = https://github.com/filecoin-project/go-cbor-util.git
+	branch = master
+[submodule "support/go-crypto"]
+	path = support/go-crypto
+	url = https://github.com/filecoin-project/go-crypto.git
+	branch = master
+[submodule "support/go-data-transfer"]
+	path = support/go-data-transfer
+	url = https://github.com/filecoin-project/go-data-transfer.git
+	branch = master
+[submodule "support/go-fil-commcid"]
+	path = support/go-fil-commcid
+	url = https://github.com/filecoin-project/go-fil-commcid.git
+	branch = master
+[submodule "support/go-padreader"]
+	path = support/go-padreader
+	url = https://github.com/filecoin-project/go-padreader.git
+	branch = master
+[submodule "support/go-sectorbuilder"]
+	path = support/go-sectorbuilder
+	url = https://github.com/filecoin-project/go-sectorbuilder.git
+	branch = master
+[submodule "support/go-statemachine"]
+	path = support/go-statemachine
+	url = https://github.com/filecoin-project/go-statemachine.git
+	branch = master
+[submodule "support/go-statestore"]
+	path = support/go-statestore
+	url = https://github.com/filecoin-project/go-statestore.git
+	branch = master
+[submodule "support/go-hamt-ipld"]
+	path = support/go-hamt-ipld
+	url = https://github.com/ipfs/go-hamt-ipld.git
+	branch = master
+[submodule "support/go-ipld-cbor"]
+	path = support/go-ipld-cbor
+	url = https://github.com/ipfs/go-ipld-cbor.git
+	branch = master
